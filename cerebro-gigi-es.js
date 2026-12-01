@@ -227,7 +227,7 @@ const GIGI_BRAIN = [
    "la bebida esta incluida",
    "bebida"
   ],
-  "reply": "El paseo del Pantanal Carioca dura en promedio <b>35 a 40 minutos</b>. 🚤<br><br>El barco es <b>de grupo</b> (compartido) y sale con un <b>mínimo de 2 personas</b>. Salidas cada media hora, de 8h a 17h30.<br><br>El paquete de <b>R${{p:pantanal_almoco}} por persona</b> incluye el paseo y el almuerzo ejecutivo — <b>la bebida no está incluida</b>.<br><br>¡Dime la <b>fecha</b> y <b>cuántas personas</b> y confirmo el horario!",
+  "reply": "El paseo del Pantanal Carioca dura en promedio <b>35 a 40 minutos</b>. 🚤<br><br>El barco es <b>de grupo</b> (compartido) y sale <b>incluso con 1 sola persona</b>. Salidas cada media hora, de 8h a 17h30.<br><br>El paquete de <b>R${{p:pantanal_almoco}} por persona</b> incluye el paseo y el almuerzo ejecutivo — <b>la bebida no está incluida</b>.<br><br>¡Dime la <b>fecha</b> y <b>cuántas personas</b> y confirmo el horario!",
   "showWhatsapp": true
  },
  {

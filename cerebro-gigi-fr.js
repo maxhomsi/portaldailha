@@ -227,7 +227,7 @@ const GIGI_BRAIN = [
    "les boissons sont incluses",
    "boisson"
   ],
-  "reply": "La balade du Pantanal Carioca dure en moyenne <b>35 à 40 minutes</b>. 🚤<br><br>Le bateau est <b>collectif</b> (partagé) et part avec un <b>minimum de 2 personnes</b>. Départs toutes les demi-heures, de 8h à 17h30.<br><br>Le forfait à <b>R${{p:pantanal_almoco}} par personne</b> comprend la balade et le déjeuner — <b>les boissons ne sont pas incluses</b>.<br><br>Dites-moi la <b>date</b> et le <b>nombre de personnes</b> et je confirme l'horaire !",
+  "reply": "La balade du Pantanal Carioca dure en moyenne <b>35 à 40 minutes</b>. 🚤<br><br>Le bateau est <b>collectif</b> (partagé) et part <b>même avec 1 seule personne</b>. Départs toutes les demi-heures, de 8h à 17h30.<br><br>Le forfait à <b>R${{p:pantanal_almoco}} par personne</b> comprend la balade et le déjeuner — <b>les boissons ne sont pas incluses</b>.<br><br>Dites-moi la <b>date</b> et le <b>nombre de personnes</b> et je confirme l'horaire !",
   "showWhatsapp": true
  },
  {

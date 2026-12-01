@@ -237,7 +237,7 @@ const GIGI_BRAIN = [
    "饮料",
    "最少几人"
   ],
-  "reply": "The Pantanal Carioca tour lasts <b>35 to 40 minutes</b> on average. 🚤<br><br>It is a <b>group (shared) boat</b> and runs with a <b>minimum of 2 people</b>. Departures every half hour, from 8am to 5:30pm.<br><br>The <b>R${{p:pantanal_almoco}} per person</b> package covers the tour and the set lunch — <b>drinks are not included</b>.<br><br>Tell me the <b>date</b> and <b>how many people</b> and I'll confirm the time!",
+  "reply": "The Pantanal Carioca tour lasts <b>35 to 40 minutes</b> on average. 🚤<br><br>It is a <b>group (shared) boat</b> and runs <b>even with just 1 person</b>. Departures every half hour, from 8am to 5:30pm.<br><br>The <b>R${{p:pantanal_almoco}} per person</b> package covers the tour and the set lunch — <b>drinks are not included</b>.<br><br>Tell me the <b>date</b> and <b>how many people</b> and I'll confirm the time!",
   "showWhatsapp": true
  },
  {

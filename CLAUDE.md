@@ -50,11 +50,11 @@ registrou mesmo assim.
 O site é PWA com service worker. O `sw.js` tem:
 
 ```js
-const CACHE_NAME = 'ilha-gigoia-v44';
-const CACHE_STATIC = 'ilha-static-v44';
+const CACHE_NAME = 'ilha-gigoia-v45';
+const CACHE_STATIC = 'ilha-static-v45';
 ```
 
-(v44 desde 27/11/2026, o Kauai virou Venezza Gastrobar. v43 desde 26/11/2026, Pix avulso na página de pagamento. Confira o número no próprio
+(v45 desde 30/11/2026, o Pantanal sai mesmo com 1 pessoa (não existe mínimo de 2). v44 desde 27/11/2026, o Kauai virou Venezza Gastrobar. v43 desde 26/11/2026, Pix avulso na página de pagamento. Confira o número no próprio
 `sw.js` antes de subir: ele muda a cada leva.)
 
 **Subir HTML/CSS/JS novo sem subir esse número (v43 → v44) entrega o arquivo velho
